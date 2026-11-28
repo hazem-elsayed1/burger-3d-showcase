@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local environment files
+.env
+.env.*
+*.local
+
+# Editor and assistant settings
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# OS and OneDrive metadata
+.DS_Store
+Thumbs.db
+desktop.ini
