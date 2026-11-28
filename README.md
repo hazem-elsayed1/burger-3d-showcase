@@ -4,8 +4,9 @@ A scroll-driven 3D burger and concept menu for an unofficial Buffalo Burger rede
 
 > **Unofficial concept.** This is an independent portfolio project. The menu, burger names, prices, and visuals are illustrative. The site has no affiliation with Buffalo Burger.
 
-<!-- Demo video: upload the 3D sequence MP4 through GitHub's web editor and keep the generated URL on its own line here. -->
 <!-- Live demo: add the deployed URL here once the site is published. -->
+
+https://github.com/user-attachments/assets/aba43ecd-bda8-43b7-a26b-c54d88c060fd
 
 <p align="center">
   <img src="docs/burger-layers.webp" width="420" alt="A 3D cheeseburger separated into six labelled layers: sesame bun, leaf lettuce, tomato, melted cheese, smashed beef, and toasted bun.">
